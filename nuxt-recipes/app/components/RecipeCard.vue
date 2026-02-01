@@ -7,19 +7,34 @@ defineProps<{
   servings: number;
   description: string;
 }>();
+
 </script>
 
 <template>
   <div class="recipe-card">
-    <img :src="image" alt="Fotka jídla" />
+    <img v-if="image" :src="image" alt="Fotka jídla" />
+<img
+  v-else
+  src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=400"
+  alt="Výchozí fotka jídla"
+/>
 
     <div class="info">
       <h3>{{ title }}</h3>
 
       <div class="label-container">
-        <span>{{ prepTime }} min</span>
-        <span>{{ servings }} porcí</span>
-        <span>{{ difficulty }}</span>
+        <Badge variant="gray">{{ prepTime }} min</Badge>
+        <Badge variant="gray">{{ servings }} porcí</Badge>
+
+        <Badge v-if="difficulty === 'easy'" variant="green">
+          Snadné
+        </Badge>
+        <Badge v-else-if="difficulty === 'medium'" variant="orange">
+          Střední
+        </Badge>
+        <Badge v-else variant="red">
+          Těžké
+        </Badge>
       </div>
 
       <p>{{ description }}</p>
