@@ -49,16 +49,16 @@ defineProps<{
   gap: 20px;
   align-items: flex-start;
   padding: 20px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #e5e7eb66;
   border-radius: 16px;
-  background: #ffffff;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  background: #ffffff48;
+  box-shadow: 0 4px 16px rgba(186, 186, 186, 0.216);
   transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .recipe-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 24px rgba(228, 242, 255, 0.993);
 }
 
 img {
@@ -73,7 +73,7 @@ h3 {
   margin: 0 0 12px;
   font-size: 1.5rem;
   font-weight: 700;
-  color: #111827;
+  color: #7d828c;
 }
 
 .label-container {
@@ -86,7 +86,7 @@ h3 {
 p {
   margin: 0;
   font-size: 0.95rem;
-  color: #6b7280;
+  color: #51545a;
   line-height: 1.5;
 }
 </style>

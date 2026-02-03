@@ -42,6 +42,7 @@
 ]</script>
 
 <template>
+  <div class="bg-gradient"></div>
   <main>
     <h1>Kniha receptů</h1>
     <section>
@@ -61,11 +62,25 @@
 
 
 <style scoped>
+.bg-gradient {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background: linear-gradient(135deg, #b2d9f5 0%, #79d7e7 100%);
+  background-attachment: fixed;
+}
+main {
+ min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
 h1 {
   text-align: center;
   font-size: 2.5rem;
   margin-bottom: 30px;
-  color: #111827;
+  color: #7d828c;
 }
 
 section {
@@ -75,5 +90,6 @@ section {
   justify-content: center;
   padding: 20px 0;
 }
+
 </style>
 

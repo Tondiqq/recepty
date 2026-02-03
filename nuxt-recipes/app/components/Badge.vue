@@ -23,26 +23,26 @@ span {
 }
 
 .gray {
-  background: #f3f4f6;
-  border-color: #d1d5db;
+  background: #f3f4f6b5;
+  border-color: #d1d5dbcb;
   color: #374151;
 }
 
 .green {
-  background: #d1fae5;
-  border-color: #6ee7b7;
-  color: #065f46;
+  background: #a8f3ae;
+  border-color: #435243;
+  color: #425f57;
 }
 
 .orange {
-  background: #fed7aa;
-  border-color: #fdba74;
-  color: #9a3412;
+  background: #f6e7d7;
+  border-color: #a26727;
+  color: #a7624b;
 }
 
 .red {
-  background: #fecaca;
-  border-color: #fca5a5;
-  color: #991b1b;
+  background: #f6dbdb;
+  border-color: #be3e3e;
+  color: #7a2222;
 }
 </style>
